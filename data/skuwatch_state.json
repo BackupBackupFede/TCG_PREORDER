@@ -3964,7 +3964,7 @@
   "one-piece-card-game-heroines-special-set-premium-bandai-eng": {
    "titre": "One Piece Card Game Heroines Special Set Premium Bandai – ENG",
    "langue": "EN",
-   "dispo": true,
+   "dispo": false,
    "prix": 209.9,
    "url": "https://baruzcard.it/products/one-piece-card-game-heroines-special-set-premium-bandai-eng"
   },
@@ -6156,6 +6156,27 @@
   }
  },
  "crispycards.de": {
+  "pokemon-delta-reign-display-eng": {
+   "titre": "Pokémon Delta Reign Display (ENG)",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 199.99,
+   "url": "https://crispycards.de/products/pokemon-delta-reign-display-eng"
+  },
+  "pokemon-delta-reign-elite-trainer-box-eng": {
+   "titre": "Pokémon Delta Reign Elite Trainer Box (ENG)",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 84.99,
+   "url": "https://crispycards.de/products/pokemon-delta-reign-elite-trainer-box-eng"
+  },
+  "one-piece-op-17-the-world-strongest-warriors-display-jp": {
+   "titre": "One Piece OP-17 The World Strongest Warriors Display (JP)",
+   "langue": "JP",
+   "dispo": true,
+   "prix": 94.9,
+   "url": "https://crispycards.de/products/one-piece-op-17-the-world-strongest-warriors-display-jp"
+  },
   "one-piece-the-dominance-of-god-double-pack-set-dp13-eng": {
    "titre": "One Piece The Dominance of God Double-Pack-Set DP13 (ENG)",
    "langue": "EN",
@@ -7555,20 +7576,6 @@
    "dispo": true,
    "prix": 49.99,
    "url": "https://crispycards.de/products/pokemon-ascended-heroes-tech-sticker-collection-eng"
-  },
-  "pokemon-celebrations-dragapult-collection-eng": {
-   "titre": "Pokémon Celebrations Dragapult Collection (ENG)",
-   "langue": "EN",
-   "dispo": false,
-   "prix": 67.99,
-   "url": "https://crispycards.de/products/pokemon-celebrations-dragapult-collection-eng"
-  },
-  "pokemon-brilliant-stars-1-pack-blister-eng": {
-   "titre": "Pokémon Brilliant Stars 1 Pack Blister (ENG)",
-   "langue": "EN",
-   "dispo": true,
-   "prix": 24.99,
-   "url": "https://crispycards.de/products/pokemon-brilliant-stars-1-pack-blister-eng"
   }
  },
  "aquitaz.se": {
@@ -16804,6 +16811,34 @@
    "dispo": true,
    "prix": 599.94,
    "url": "https://gs-gameon.com/products/monkey-d-luffy-op11-118-v-3-a-fist-of-divine-speed-non-english-manga-rare-118-817496"
+  },
+  "boa-hancock-op14-112-v-2-the-azure-sea-s-seven-asia-region-legal-alternate-art-112-861937": {
+   "titre": "Boa Hancock (OP14-112) - The Azure Sea's Seven (Asia Region Legal) (Alternate Art) [OP14-JP-112]",
+   "langue": "JP",
+   "dispo": true,
+   "prix": 39.96,
+   "url": "https://gs-gameon.com/products/boa-hancock-op14-112-v-2-the-azure-sea-s-seven-asia-region-legal-alternate-art-112-861937"
+  },
+  "sabo-op07-118-carrying-on-his-will-non-english-special-rare-op07-118-845688": {
+   "titre": "Sabo (OP07-118) - Carrying on his Will (Non-English) (Special Rare) [OP13-JP-OP07-118]",
+   "langue": "JP",
+   "dispo": true,
+   "prix": 34.98,
+   "url": "https://gs-gameon.com/products/sabo-op07-118-carrying-on-his-will-non-english-special-rare-op07-118-845688"
+  },
+  "carrot-op08-023-v-2-the-best-vol-2-non-english-special-rare-op08-023-838961": {
+   "titre": "Carrot (OP08-023) - The Best Vol. 2 (Non-English) (Special Rare) [PRB02-JP-OP08-023]",
+   "langue": "JP",
+   "dispo": true,
+   "prix": 25.99,
+   "url": "https://gs-gameon.com/products/carrot-op08-023-v-2-the-best-vol-2-non-english-special-rare-op08-023-838961"
+  },
+  "rob-lucci-op03-092-awakening-of-the-new-era-non-english-special-rare-op03-092-733271": {
+   "titre": "Rob Lucci (OP03-092) - Awakening of the New Era (Non-English) (Special Rare) [OP05-JP-OP03-092]",
+   "langue": "JP",
+   "dispo": true,
+   "prix": 28.94,
+   "url": "https://gs-gameon.com/products/rob-lucci-op03-092-awakening-of-the-new-era-non-english-special-rare-op03-092-733271"
   }
  },
  "starzcollectibles.com": {
