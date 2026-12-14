@@ -1543,7 +1543,7 @@
    "url": "https://fantasiacards.de/products/pokemon-30th-celebration-complete-starter-set-27-cards-jp-versand-mitte-november-2026"
   },
   "jurassic-park-tcg-raptor-strike-ex-01-expansion-booster-display-eng-vorbestellung-release-01-03-27": {
-   "titre": "Jurassic Park TCG - Raptor Strike - EX-01 - Expansion Booster Display - [ENG] (Vorbestellung - Release: 01.03.27)",
+   "titre": "Jurassic Park TCG - Raptor Strike - EX-01 - Expansion Booster Display - [ENG]",
    "langue": "EN",
    "dispo": true,
    "prix": 89.99,
@@ -1605,12 +1605,12 @@
    "prix": 229.99,
    "url": "https://fantasiacards.de/products/one-piece-card-game-op15-adventure-on-kamis-island-display-eng"
   },
-  "one-piece-card-game-op19-display-jp-vorbestellung-release-05-03-27": {
-   "titre": "One Piece Card Game - OP19 - Come in, World - Display [JP] (Vorbestellung - Release: 05.03.27)",
+  "one-piece-card-game-op19-come-in-world-display-jp": {
+   "titre": "One Piece Card Game - OP19 - Come in, World - Display [JP]",
    "langue": "JP",
    "dispo": true,
-   "prix": 169.99,
-   "url": "https://fantasiacards.de/products/one-piece-card-game-op19-display-jp-vorbestellung-release-05-03-27"
+   "prix": 119.99,
+   "url": "https://fantasiacards.de/products/one-piece-card-game-op19-come-in-world-display-jp"
   },
   "one-piece-card-game-op05-awakening-of-the-new-era-booster-eng": {
    "titre": "One Piece Card Game - OP05 - Awakening of the New Era - Booster [ENG]",
@@ -6100,6 +6100,27 @@
   }
  },
  "crispycards.de": {
+  "pokemon-30-jahre-nacht-quajutsu-ex-tin-eng": {
+   "titre": "Pokémon 30th Celebration Greninja ex Tin (ENG)",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 54.99,
+   "url": "https://crispycards.de/products/pokemon-30-jahre-nacht-quajutsu-ex-tin-eng"
+  },
+  "pokemon-30-jahre-nacht-feelinara-ex-tin-eng": {
+   "titre": "Pokémon 30th Celebration Sylveon ex Tin (ENG)",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 49.99,
+   "url": "https://crispycards.de/products/pokemon-30-jahre-nacht-feelinara-ex-tin-eng"
+  },
+  "pokemon-mega-greninja-ex-premium-collection-eng": {
+   "titre": "Pokémon Mega Greninja ex Premium Collection (ENG)",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 52.99,
+   "url": "https://crispycards.de/products/pokemon-mega-greninja-ex-premium-collection-eng"
+  },
   "pokemon-paldea-friends-mini-tin-eng": {
    "titre": "Pokémon Paldea Friends Mini Tin (ENG)",
    "langue": "EN",
@@ -7513,27 +7534,6 @@
    "dispo": true,
    "prix": 64.99,
    "url": "https://crispycards.de/products/pokemon-lillie-premium-tournament-collection-eng"
-  },
-  "one-piece-grand-line-5-booster-bundle": {
-   "titre": "One Piece Grand Line 5 Booster Bundle (ENG)",
-   "langue": "EN",
-   "dispo": false,
-   "prix": 44.99,
-   "url": "https://crispycards.de/products/one-piece-grand-line-5-booster-bundle"
-  },
-  "one-piece-anniversary-limited-drop-bundle": {
-   "titre": "One Piece Anniversary Booster Bundle (ENG)",
-   "langue": "EN",
-   "dispo": true,
-   "prix": 38.99,
-   "url": "https://crispycards.de/products/one-piece-anniversary-limited-drop-bundle"
-  },
-  "pokemon-chilling-regin-1-pack-blister-eng": {
-   "titre": "Pokémon Chilling Reign Premium Checklane Blister (ENG)",
-   "langue": "EN",
-   "dispo": true,
-   "prix": 21.99,
-   "url": "https://crispycards.de/products/pokemon-chilling-regin-1-pack-blister-eng"
   }
  },
  "aquitaz.se": {
@@ -14335,13 +14335,6 @@
    "prix": 125.0,
    "url": "https://relictcg.com/products/display-pokemon-go-s10b-jpn"
   },
-  "display-terrastal-festival-sv8a-jpn": {
-   "titre": "Display Pokémon - Terastal Festival - SV8a - JPN",
-   "langue": "JP",
-   "dispo": true,
-   "prix": 100.0,
-   "url": "https://relictcg.com/products/display-terrastal-festival-sv8a-jpn"
-  },
   "nymphali-ex-sv8a-212-terastal-festival-pca-10-jpn": {
    "titre": "Nymphali ex - sv8a 212 - Terastal Festival - PCA 10 - JPN",
    "langue": "JP",
@@ -15303,21 +15296,21 @@
   "pokemon-tcg-first-partner-illustration-collection-booster-collection-vol-3-en": {
    "titre": "Pokémon TCG | First Partner Illustration Collection | Booster Collection Vol. 3 (EN) (Limit: 1/Person)",
    "langue": "EN",
-   "dispo": false,
+   "dispo": true,
    "prix": 29.99,
    "url": "https://tcgviert.com/products/pokemon-tcg-first-partner-illustration-collection-booster-collection-vol-3-en"
   },
   "pokemon-tcg-first-partner-illustration-collection-2-booster-collection-en-limit-1-person": {
    "titre": "Pokémon TCG | First Partner Illustration Collection 2 | Booster Collection (EN) (Limit: 1/Person)",
    "langue": "EN",
-   "dispo": false,
+   "dispo": true,
    "prix": 24.99,
    "url": "https://tcgviert.com/products/pokemon-tcg-first-partner-illustration-collection-2-booster-collection-en-limit-1-person"
   },
   "pokemon-tcg-salamence-ex-reshiram-ex-premium-collection-en-limit-1-kunde": {
    "titre": "Pokémon TCG | Salamence ex & Reshiram ex | Premium Collection (EN) (Limit: 1/Kunde)",
    "langue": "EN",
-   "dispo": false,
+   "dispo": true,
    "prix": 109.99,
    "url": "https://tcgviert.com/products/pokemon-tcg-salamence-ex-reshiram-ex-premium-collection-en-limit-1-kunde"
   },
@@ -16853,13 +16846,6 @@
    "dispo": true,
    "prix": 650.0,
    "url": "https://gs-gameon.com/products/silvers-rayleigh-op08-118-v-3-two-legends-non-english-manga-rare-118-771765"
-  },
-  "trafalgar-law-op13-031-adventure-on-kami-s-island-asia-region-legal-special-rare-op13-031-875141": {
-   "titre": "Trafalgar Law (OP13-031) - Adventure on Kami’s Island (Asia Region Legal) (Special Rare) [OP15-JP-OP13-031]",
-   "langue": "JP",
-   "dispo": true,
-   "prix": 199.99,
-   "url": "https://gs-gameon.com/products/trafalgar-law-op13-031-adventure-on-kami-s-island-asia-region-legal-special-rare-op13-031-875141"
   },
   "zoro-juurou-st18-004-legacy-of-the-master-non-english-special-rare-st18-004-830376": {
    "titre": "Zoro-Juurou (ST18-004) - Legacy of the Master (Non-English) (Special Rare) [OP12-JP-ST18-004]",
