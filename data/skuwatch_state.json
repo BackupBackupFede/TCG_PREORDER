@@ -6250,7 +6250,7 @@
   "one-piece-the-dominance-of-god-double-pack-set-dp13-eng": {
    "titre": "One Piece The Dominance of God Double-Pack-Set DP13 (ENG)",
    "langue": "EN",
-   "dispo": false,
+   "dispo": true,
    "prix": 29.99,
    "url": "https://crispycards.de/products/one-piece-the-dominance-of-god-double-pack-set-dp13-eng"
   },
@@ -6271,7 +6271,7 @@
   "one-piece-eb-05-heroines-edition-vol-2-display-eng": {
    "titre": "One Piece EB-05 Heroines Edition Vol.2 Display (ENG)",
    "langue": "EN",
-   "dispo": false,
+   "dispo": true,
    "prix": 219.99,
    "url": "https://crispycards.de/products/one-piece-eb-05-heroines-edition-vol-2-display-eng"
   },
@@ -6733,7 +6733,7 @@
   "one-piece-op-17-the-world-strongest-warriors-display-eng": {
    "titre": "One Piece OP 17 The World Strongest Warriors Display (ENG)",
    "langue": "EN",
-   "dispo": false,
+   "dispo": true,
    "prix": 299.99,
    "url": "https://crispycards.de/products/one-piece-op-17-the-world-strongest-warriors-display-eng"
   },
@@ -17028,6 +17028,13 @@
    "dispo": true,
    "prix": 34.98,
    "url": "https://gs-gameon.com/products/sabo-op07-118-carrying-on-his-will-non-english-special-rare-op07-118-845688"
+  },
+  "carrot-op08-023-v-2-the-best-vol-2-non-english-special-rare-op08-023-838961": {
+   "titre": "Carrot (OP08-023) - The Best Vol. 2 (Non-English) (Special Rare) [PRB02-JP-OP08-023]",
+   "langue": "JP",
+   "dispo": true,
+   "prix": 25.99,
+   "url": "https://gs-gameon.com/products/carrot-op08-023-v-2-the-best-vol-2-non-english-special-rare-op08-023-838961"
   }
  },
  "starzcollectibles.com": {
