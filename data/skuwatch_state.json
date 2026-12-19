@@ -3982,6 +3982,27 @@
   }
  },
  "baruzcard.it": {
+  "one-piece-card-game-eb-06-east-blue-extra-booster-box-eng": {
+   "titre": "One Piece Card Game EB06 East Blue Extra Booster Box 24 Buste ENG",
+   "langue": "EN",
+   "dispo": false,
+   "prix": 199.9,
+   "url": "https://baruzcard.it/products/one-piece-card-game-eb-06-east-blue-extra-booster-box-eng"
+  },
+  "one-piece-premium-card-collection-best-selection-vol-7-eng": {
+   "titre": "One Piece Card Game – Premium Card Collection Best Selection Vol. 7 ENG",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 44.9,
+   "url": "https://baruzcard.it/products/one-piece-premium-card-collection-best-selection-vol-7-eng"
+  },
+  "cardfight-vanguard-vge-vl-bt02-booster-box-16-buste-eng": {
+   "titre": "Cardfight!! Vanguard – Booster Pack 02 [VGE-VL-BT02] – Box 16 Buste ENG",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 99.9,
+   "url": "https://baruzcard.it/products/cardfight-vanguard-vge-vl-bt02-booster-box-16-buste-eng"
+  },
   "one-piece-card-game-st38-baroque-works-sealed-box-display-6-starter-deck-eng": {
    "titre": "One Piece Card Game ST38 Baroque Works Sealed Box Display 6 Starter Deck – ENG",
    "langue": "EN",
@@ -4459,7 +4480,7 @@
    "url": "https://baruzcard.it/products/magic-marvels-spiderman-gift-bundle-eng-sealed-case-6-pezzi"
   },
   "one-piece-sealed-case-prb02-premium-booster-2-12-box-eng": {
-   "titre": "One Piece Sealed Case PRB02 Premium Booster 2 - 12 Box ENG",
+   "titre": "One Piece Card Game PRB-02 Premium Booster 2 – Case Sigillato ENG",
    "langue": "EN",
    "dispo": false,
    "prix": 1399.9,
@@ -6181,7 +6202,7 @@
    "titre": "Pokémon 30th Celebration Booster Bundle (ENG)",
    "langue": "EN",
    "dispo": true,
-   "prix": 79.99,
+   "prix": 82.99,
    "url": "https://crispycards.de/products/pokemon-30-jahre-boosterbundle-eng"
   },
   "pokemon-30-jahre-mini-tin-eng": {
@@ -16709,13 +16730,6 @@
    "dispo": false,
    "prix": 189.95,
    "url": "https://rarecards.nl/products/one-piece-jp-a-fist-of-divine-speed-op-11-booster-box-shrink"
-  },
-  "dark-weezing-jp-021-048-pokemon-web-normal": {
-   "titre": "Dark Weezing (JP) 021/048 - Pokemon Web - Normal",
-   "langue": "JP",
-   "dispo": true,
-   "prix": 31.95,
-   "url": "https://rarecards.nl/products/dark-weezing-jp-021-048-pokemon-web-normal"
   }
  },
  "pokefamily.nl": {
@@ -16875,13 +16889,6 @@
    "prix": 239.99,
    "url": "https://gs-gameon.com/products/zeus-op11-106-egghead-crisis-asia-region-legal-special-rare-op11-106-871503"
   },
-  "boa-hancock-op14-112-v-3-the-azure-sea-s-seven-asia-region-legal-special-rare-112-861938": {
-   "titre": "Boa Hancock (OP14-112) - The Azure Sea's Seven (Asia Region Legal) (Special Rare) [OP14-JP-112]",
-   "langue": "JP",
-   "dispo": true,
-   "prix": 269.99,
-   "url": "https://gs-gameon.com/products/boa-hancock-op14-112-v-3-the-azure-sea-s-seven-asia-region-legal-special-rare-112-861938"
-  },
   "smoker-op10-030-carrying-on-his-will-non-english-special-rare-op10-030-845694": {
    "titre": "Smoker (OP10-030) - Carrying on his Will (Non-English) (Special Rare) [OP13-JP-OP10-030]",
    "langue": "JP",
@@ -16951,13 +16958,6 @@
    "dispo": true,
    "prix": 37.89,
    "url": "https://gs-gameon.com/products/gum-gum-fire-fist-pistol-red-hawk-op11-114-v-2-a-fist-of-divine-speed-non-english-alternate-art-114-817490"
-  },
-  "boa-hancock-op07-038-v-2-500-years-into-the-future-non-english-alternate-art-038-759052": {
-   "titre": "Boa Hancock (OP07-038) - 500 Years into the Future (Non-English) (Alternate Art) [OP07-JP-038]",
-   "langue": "JP",
-   "dispo": true,
-   "prix": 47.98,
-   "url": "https://gs-gameon.com/products/boa-hancock-op07-038-v-2-500-years-into-the-future-non-english-alternate-art-038-759052"
   },
   "monkey-d-luffy-op05-060-v-2-awakening-of-the-new-era-non-english-alternate-art-060-733358": {
    "titre": "Monkey.D.Luffy (OP05-060) - Awakening of the New Era (Non-English) (Alternate Art) [OP05-JP-060]",
@@ -17137,7 +17137,7 @@
   "one-piece-card-game-starter-deck-st-38-blu-nero-baroque-works-eng": {
    "titre": "One Piece Card Game – Starter Deck ST-38 BLU/NERO Baroque Works (ENG)",
    "langue": "EN",
-   "dispo": true,
+   "dispo": false,
    "prix": 24.99,
    "url": "https://gs-gameon.com/products/one-piece-card-game-starter-deck-st-38-blu-nero-baroque-works-eng"
   },
@@ -17154,6 +17154,13 @@
    "dispo": true,
    "prix": 198.99,
    "url": "https://gs-gameon.com/products/charlotte-pudding-op17-109-heroines-edition-vol-2-asia-region-legal-special-rare-op17-109-924756"
+  },
+  "sabo-op07-118-carrying-on-his-will-non-english-special-rare-op07-118-845688": {
+   "titre": "Sabo (OP07-118) - Carrying on his Will (Non-English) (Special Rare) [OP13-JP-OP07-118]",
+   "langue": "JP",
+   "dispo": true,
+   "prix": 34.98,
+   "url": "https://gs-gameon.com/products/sabo-op07-118-carrying-on-his-will-non-english-special-rare-op07-118-845688"
   }
  },
  "starzcollectibles.com": {
@@ -19140,7 +19147,7 @@
   "display-one-piece-heroines-edition-vol-2-japonais": {
    "titre": "Display Extra Booster Heroines Edition Vol. 2 – One Piece Card Game EB05 (Japonais)",
    "langue": "JP",
-   "dispo": true,
+   "dispo": false,
    "prix": 89.9,
    "url": "https://lerepaireducollectionneur.fr/products/display-one-piece-heroines-edition-vol-2-japonais"
   },
