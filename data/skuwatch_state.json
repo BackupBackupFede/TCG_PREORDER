@@ -1707,7 +1707,7 @@
    "titre": "Divine Cross - Kakeguri - Display [JP]",
    "langue": "JP",
    "dispo": true,
-   "prix": 99.99,
+   "prix": 89.99,
    "url": "https://fantasiacards.de/products/divine-cross-kakeguri-display-jp"
   },
   "pokemon-terastal-festival-ex-sv8a-display-jp": {
@@ -6170,6 +6170,13 @@
   }
  },
  "crispycards.de": {
+  "one-piece-card-game-st-38-starter-deck-eng": {
+   "titre": "One Piece Card Game ST-38 Starter Deck (ENG)",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 24.99,
+   "url": "https://crispycards.de/products/one-piece-card-game-st-38-starter-deck-eng"
+  },
   "one-piece-illustration-box-ib-09-eng": {
    "titre": "One Piece Illustration Box IB-09 (ENG)",
    "langue": "EN",
@@ -7653,13 +7660,6 @@
    "dispo": false,
    "prix": 64.99,
    "url": "https://crispycards.de/products/one-piece-op-12-legacy-of-the-master-display-jp"
-  },
-  "one-piece-double-pack-set-vol-9-eng": {
-   "titre": "One Piece Double Pack Set Vol.9 (ENG)",
-   "langue": "EN",
-   "dispo": false,
-   "prix": 59.99,
-   "url": "https://crispycards.de/products/one-piece-double-pack-set-vol-9-eng"
   }
  },
  "aquitaz.se": {
@@ -13516,13 +13516,6 @@
    "dispo": true,
    "prix": 99.9,
    "url": "https://cardcosmos.de/products/one-piece-weihnachtsgeschenkbundle-l-deluxe-opening-op17-japanisch"
-  },
-  "one-piece-monkey-d-luffy-st29-001-magazine-vol-21-promo-japanisch": {
-   "titre": "One Piece - Monkey D. Luffy Magazine Vol. 21 Promo Einzelkarte - JPN",
-   "langue": "JP",
-   "dispo": false,
-   "prix": 0.0,
-   "url": "https://cardcosmos.de/products/one-piece-monkey-d-luffy-st29-001-magazine-vol-21-promo-japanisch"
   },
   "pokemon-weihnachtsgeschenkbundle-l-japanische-display-collection-japanisch": {
    "titre": "Pokémon - Weihnachtsgeschenkbundle L - Japanische Display Collection - JPN",
