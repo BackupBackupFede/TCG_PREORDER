@@ -1354,14 +1354,14 @@
    "url": "https://fantasiacards.de/products/one-piece-card-game-illustration-box-vol-10-eng"
   },
   "one-piece-card-game-premium-card-collection-live-action-edition-vol-2-straw-hat-crew-eng": {
-   "titre": "One Piece Card Game - Premium Card Collection - Live Action Edition vol.2 Straw Hat Crew- [ENG]",
+   "titre": "One Piece Card Game - Premium Card Collection - Live Action Edition Vol. 2 Straw Hat Crew - [ENG]",
    "langue": "EN",
    "dispo": true,
    "prix": 24.99,
    "url": "https://fantasiacards.de/products/one-piece-card-game-premium-card-collection-live-action-edition-vol-2-straw-hat-crew-eng"
   },
   "one-piece-card-game-premium-card-collection-live-action-edition-vol-2-baroque-works-eng": {
-   "titre": "One Piece Card Game - Premium Card Collection -Live Action Edition vol.2 Baroque Works- [ENG]",
+   "titre": "One Piece Card Game - Premium Card Collection - Live Action Edition Vol. 2 Baroque Works - [ENG]",
    "langue": "EN",
    "dispo": true,
    "prix": 24.99,
@@ -1496,7 +1496,7 @@
   "pokemon-30th-celebration-sylveon-ex-tin-eng": {
    "titre": "Pokemon - 30th Celebration - Sylveon ex Tin [ENG]",
    "langue": "EN",
-   "dispo": false,
+   "dispo": true,
    "prix": 59.99,
    "url": "https://fantasiacards.de/products/pokemon-30th-celebration-sylveon-ex-tin-eng"
   },
@@ -4006,28 +4006,28 @@
   "one-piece-card-game-st38-baroque-works-sealed-box-display-6-starter-deck-eng": {
    "titre": "One Piece Card Game ST38 Baroque Works Sealed Box Display 6 Starter Deck – ENG",
    "langue": "EN",
-   "dispo": true,
+   "dispo": false,
    "prix": 119.9,
    "url": "https://baruzcard.it/products/one-piece-card-game-st38-baroque-works-sealed-box-display-6-starter-deck-eng"
   },
   "one-piece-card-game-st37-the-desert-princess-and-the-pirates-sealed-box-display-6-starter-deck-eng": {
    "titre": "One Piece Card Game ST37 The Desert Princess and the Pirates Sealed Box Display 6 Starter Deck – ENG",
    "langue": "EN",
-   "dispo": true,
+   "dispo": false,
    "prix": 119.9,
    "url": "https://baruzcard.it/products/one-piece-card-game-st37-the-desert-princess-and-the-pirates-sealed-box-display-6-starter-deck-eng"
   },
   "one-piece-card-game-st37-st38-alabasta-baroque-works-bundle-3x-coppia-6-starter-deck-eng": {
    "titre": "One Piece Card Game ST37 + ST38 Alabasta Baroque Works Bundle 3X Coppia 6 Starter Deck – ENG",
    "langue": "EN",
-   "dispo": true,
+   "dispo": false,
    "prix": 119.9,
    "url": "https://baruzcard.it/products/one-piece-card-game-st37-st38-alabasta-baroque-works-bundle-3x-coppia-6-starter-deck-eng"
   },
   "one-piece-card-game-st37-the-desert-princess-and-the-pirates-st38-baroque-works-bundle-2-starter-deck-eng": {
    "titre": "One Piece Card Game ST37 The Desert Princess and the Pirates + ST38 Baroque Works Bundle 2 Starter Deck – ENG",
    "langue": "EN",
-   "dispo": true,
+   "dispo": false,
    "prix": 39.9,
    "url": "https://baruzcard.it/products/one-piece-card-game-st37-the-desert-princess-and-the-pirates-st38-baroque-works-bundle-2-starter-deck-eng"
   },
@@ -4667,6 +4667,13 @@
    "dispo": false,
    "prix": 89.9,
    "url": "https://baruzcard.it/products/one-piece-starter-deck-bundle-st23-st28"
+  },
+  "one-piece-starter-deck-monkey-d-luffy-st26-eng": {
+   "titre": "One Piece Starter Deck Monkey D. Luffy ST26 ENG",
+   "langue": "EN",
+   "dispo": true,
+   "prix": 29.9,
+   "url": "https://baruzcard.it/products/one-piece-starter-deck-monkey-d-luffy-st26-eng"
   },
   "pokemon-the-glory-of-team-rocket-attache-case-valigietta-team-rocket-jap": {
    "titre": "Pokemon The Glory of Team Rocket Attache Case Valigietta Team Rocket JAP",
@@ -9315,7 +9322,7 @@
   "jp-pokemon-display-munikis-zero-m3": {
    "titre": "[JP] Pokémon Display - Nihil Zero (M3)",
    "langue": "JP",
-   "dispo": true,
+   "dispo": false,
    "prix": 79.95,
    "url": "https://yonko-tcg.de/products/jp-pokemon-display-munikis-zero-m3"
   },
@@ -13510,26 +13517,12 @@
    "prix": 49.9,
    "url": "https://cardcosmos.de/products/one-piece-weihnachtsgeschenkbundle-s-grand-line-opening-japanisch"
   },
-  "pokemon-abyss-eye-30er-display-noshrink-japanisch": {
-   "titre": "Pokémon - Abyss Eye 30er Display (Ohne Folie) - JPN",
-   "langue": "JP",
-   "dispo": true,
-   "prix": 72.9,
-   "url": "https://cardcosmos.de/products/pokemon-abyss-eye-30er-display-noshrink-japanisch"
-  },
   "pokemon-30th-celebration-booster-bundle-englisch": {
    "titre": "Pokémon - 30th Celebration Booster Bundle - EN",
    "langue": "EN",
    "dispo": true,
    "prix": 79.9,
    "url": "https://cardcosmos.de/products/pokemon-30th-celebration-booster-bundle-englisch"
-  },
-  "pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch": {
-   "titre": "Pokémon - Aura Seeker M7 Booster Display (Ohne Folie) - JPN",
-   "langue": "JP",
-   "dispo": true,
-   "prix": 0.0,
-   "url": "https://cardcosmos.de/products/pokemon-aura-seeker-m7-booster-display-ohne-folie-japanisch"
   },
   "one-piece-special-goods-set-former-four-emperors-englisch": {
    "titre": "One Piece - Special Goods Set Former Four Emperors - EN",
@@ -13936,6 +13929,13 @@
    "dispo": false,
    "prix": 94.99,
    "url": "https://cardcosmos.de/products/pokemon-scarlet-violet-black-bolt-elite-top-trainer-box-en"
+  },
+  "one-piece-card-game-op-08-two-legends-booster-box-englisch": {
+   "titre": "One Piece Card Game - OP-08 - Two Legends Booster Box - EN",
+   "langue": "EN",
+   "dispo": false,
+   "prix": 104.99,
+   "url": "https://cardcosmos.de/products/one-piece-card-game-op-08-two-legends-booster-box-englisch"
   }
  },
  "evlutcg.com": {
@@ -16979,13 +16979,6 @@
    "dispo": true,
    "prix": 33.78,
    "url": "https://gs-gameon.com/products/rebecca-op05-091-v-2-the-best-vol-2-non-english-special-rare-op05-091-838804"
-  },
-  "nami-op01-016-v-2-romance-dawn-japanese-alternate-art-016-768257": {
-   "titre": "Nami (OP01-016) - Romance Dawn (Japanese) (Alternate Art) [OP01-JP-016]",
-   "langue": "JP",
-   "dispo": true,
-   "prix": 89.93,
-   "url": "https://gs-gameon.com/products/nami-op01-016-v-2-romance-dawn-japanese-alternate-art-016-768257"
   },
   "monkey-d-luffy-op13-118-v-2-carrying-on-his-will-non-english-alternate-art-118-845672": {
    "titre": "Monkey.D.Luffy (OP13-118) - Carrying on his Will (Non-English) (Alternate Art) [OP13-JP-118]",
