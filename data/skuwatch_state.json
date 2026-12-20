@@ -1392,7 +1392,7 @@
    "titre": "One Piece Card Game - OP17 - The Worlds Strongest Warriors - Display [ENG]",
    "langue": "EN",
    "dispo": true,
-   "prix": 299.99,
+   "prix": 279.99,
    "url": "https://fantasiacards.de/products/one-piece-card-game-op17-the-worlds-strongest-warriors-display-eng"
   },
   "one-piece-card-game-super-premium-collection-vol-1-jp": {
@@ -1483,7 +1483,7 @@
    "titre": "One Piece Card Game - OP18 - The Dominance of God - Display [ENG]",
    "langue": "EN",
    "dispo": true,
-   "prix": 189.99,
+   "prix": 179.99,
    "url": "https://fantasiacards.de/products/one-piece-card-game-op18-the-dominance-of-god-display-eng"
   },
   "one-piece-card-game-illustration-box-vol-5-eng-2": {
@@ -2306,7 +2306,7 @@
    "url": "https://fantasiacards.de/products/one-piece-card-game-tony-tony-chopper-book-promo-enthalten-jp"
   },
   "monkey-d-luffy-magazine-promo-vol-2-one-piece-card-game-jp": {
-   "titre": "Monkey.D.Luffy Magazine Vol.21 Promo - One Piece Card Game [JP] (Vorbestellung - Release: Dezember 2026)",
+   "titre": "Monkey.D.Luffy Magazine Vol.21 Promo - One Piece Card Game [JP]",
    "langue": "JP",
    "dispo": true,
    "prix": 69.99,
@@ -7639,27 +7639,6 @@
    "dispo": false,
    "prix": 99.99,
    "url": "https://crispycards.de/products/pokemon-white-flare-display-jp"
-  },
-  "pokemon-incandescent-arcana-display-jp": {
-   "titre": "Pokémon Incandescent Arcana Display (JP)",
-   "langue": "JP",
-   "dispo": false,
-   "prix": 74.99,
-   "url": "https://crispycards.de/products/pokemon-incandescent-arcana-display-jp"
-  },
-  "pokemon-black-bolt-display-jp": {
-   "titre": "Pokémon Black Bolt Display (JP)",
-   "langue": "JP",
-   "dispo": false,
-   "prix": 104.99,
-   "url": "https://crispycards.de/products/pokemon-black-bolt-display-jp"
-  },
-  "one-piece-op-12-legacy-of-the-master-display-jp": {
-   "titre": "One Piece OP-12 Legacy of the Master Display (JP)",
-   "langue": "JP",
-   "dispo": false,
-   "prix": 64.99,
-   "url": "https://crispycards.de/products/one-piece-op-12-legacy-of-the-master-display-jp"
   }
  },
  "aquitaz.se": {
@@ -7801,7 +7780,7 @@
   "mega-evolution-delta-reign-booster-bundle-6-bustine-pokemon-tcg-eng": {
    "titre": "Mega Evolution: Delta Reign - Booster Bundle 6 Bustine - Pokémon TCG (ENG)",
    "langue": "EN",
-   "dispo": true,
+   "dispo": false,
    "prix": 44.9,
    "url": "https://otakura.com/products/mega-evolution-delta-reign-booster-bundle-6-bustine-pokemon-tcg-eng"
   },
