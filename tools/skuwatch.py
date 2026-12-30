@@ -232,7 +232,11 @@ def main():
             etat = json.load(f)
     premier_run = not etat
 
-    evenements, pannes, coupures = [], [], []
+    evenements, coupures = [], []
+    # Une panne n'est signalee qu'une fois : on memorise les boutiques deja en
+    # panne, et elles ne redeviennent signalables qu'apres un releve reussi.
+    deja_signalees = set(etat.get("_pannes", []))
+    en_panne = {}
     cibles = charge_cibles(avec_banc)
 
     def releve(cible):
@@ -256,14 +260,14 @@ def main():
                           "ConnectionAbortedError", "RemoteDisconnected", "IncompleteRead"):
                 coupures.append(d)
             else:
-                pannes.append(f"⚠️ {d} injoignable ({erreur})")
+                en_panne[d] = f"⚠️ {d} injoignable ({erreur})"
             continue
 
         precedent = etat.get(d, {})
         # Endpoint vivant mais catalogue vide alors qu'il ne l'etait pas :
         # c'est une panne, pas une absence de stock. On ne l'ecrase pas.
         if precedent and not actuel:
-            pannes.append(f"⚠️ {d} : 0 référence alors qu'il y en avait {len(precedent)} — endpoint à vérifier")
+            en_panne[d] = f"⚠️ {d} : 0 référence alors qu'il y en avait {len(precedent)} — endpoint à vérifier"
             continue
 
         # Boutique ajoutee a la watchlist depuis le dernier run : on pose sa photo
@@ -285,18 +289,24 @@ def main():
     # Une coupure reseau isolee vaut une alerte ; une coupure massive n'en vaut
     # qu'une seule, la notre. Sans ce regroupement un partage de connexion qui
     # tombe produit une alerte par boutique surveillee.
-    if len(coupures) >= max(3, len(cibles) // 3):
+    coupure_massive = len(coupures) >= max(3, len(cibles) // 3)
+    if not coupure_massive:
+        en_panne.update({d: f"⚠️ {d} injoignable (réseau)" for d in coupures})
+    pannes = [msg for d, msg in en_panne.items() if d not in deja_signalees]
+    if coupure_massive:
         pannes.append(f"⚠️ Connexion perdue pendant le run — {len(coupures)} boutiques "
                       f"non vérifiées, aucune conclusion tirée. Relancer.")
+        # Boutiques non verifiees : on garde leur statut precedent.
+        etat["_pannes"] = sorted(set(en_panne) | (deja_signalees & set(coupures)))
     else:
-        pannes += [f"⚠️ {d} injoignable (réseau)" for d in coupures]
+        etat["_pannes"] = sorted(en_panne)
 
     with open(STATE, "w", encoding="utf-8") as f:
         json.dump(etat, f, ensure_ascii=False, indent=1)
 
     if premier_run:
-        total = sum(len(v) for v in etat.values())
-        print(f"\nPhoto de référence posée : {total} références sur {len(etat)} boutiques. "
+        total = sum(len(v) for k, v in etat.items() if k != "_pannes")
+        print(f"\nPhoto de référence posée : {total} références sur {len(etat) - 1} boutiques. "
               f"Les alertes commencent au prochain run.")
         if pannes:
             notifie(pannes)
